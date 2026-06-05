@@ -1,0 +1,45 @@
+Service Scope Builder
+
+Service Scope Builder is a practical service desk workspace for maintenance coordinator teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://scope.cathayservice.com/
+- https://scope.cathayservice.com/tool/
+- https://scope.cathayservice.com/workspace/
+- https://scope.cathayservice.com/reports/
+- https://scope.cathayservice.com/guides/
+- https://scope.cathayservice.com/library/
+- https://scope.cathayservice.com/templates/
+- https://scope.cathayservice.com/compare/
+- https://scope.cathayservice.com/checklists/
+- https://scope.cathayservice.com/integrations/
+- https://scope.cathayservice.com/settings/
+- https://scope.cathayservice.com/plans/
+- https://scope.cathayservice.com/faq/
+- https://scope.cathayservice.com/privacy/
+- https://scope.cathayservice.com/about/
+- https://scope.cathayservice.com/guides/draft-a-service-scope-1/
+- https://scope.cathayservice.com/guides/prepare-invoice-rows-2/
+- https://scope.cathayservice.com/guides/write-policy-starters-3/
+- https://scope.cathayservice.com/guides/organize-maintenance-visits-4/
+- https://scope.cathayservice.com/guides/compare-plan-limits-5/
+- https://scope.cathayservice.com/guides/export-a-review-packet-6/
+- https://scope.cathayservice.com/guides/draft-a-service-scope-7/
+- https://scope.cathayservice.com/guides/prepare-invoice-rows-8/
+- https://scope.cathayservice.com/guides/write-policy-starters-9/
+- https://scope.cathayservice.com/guides/organize-maintenance-visits-10/
+- https://scope.cathayservice.com/guides/compare-plan-limits-11/
+- https://scope.cathayservice.com/guides/export-a-review-packet-12/
+- https://scope.cathayservice.com/guides/draft-a-service-scope-13/
+- https://scope.cathayservice.com/guides/prepare-invoice-rows-14/
+- https://scope.cathayservice.com/guides/write-policy-starters-15/
+- https://scope.cathayservice.com/guides/organize-maintenance-visits-16/
+- https://scope.cathayservice.com/guides/compare-plan-limits-17/
+- https://scope.cathayservice.com/guides/export-a-review-packet-18/
+- https://scope.cathayservice.com/guides/draft-a-service-scope-19/
+- https://scope.cathayservice.com/guides/prepare-invoice-rows-20/
+- https://scope.cathayservice.com/guides/write-policy-starters-21/
+- https://scope.cathayservice.com/guides/organize-maintenance-visits-22/
+- https://scope.cathayservice.com/guides/compare-plan-limits-23/
+- https://scope.cathayservice.com/guides/export-a-review-packet-24/
+- https://scope.cathayservice.com/guides/draft-a-service-scope-25/
